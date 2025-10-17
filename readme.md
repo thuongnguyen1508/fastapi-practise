@@ -42,19 +42,32 @@ fastapi-feature-starter/
 ```
 
 ---
+
 # Quickstart
+
 python -m venv .venv
+
 ## Windows PowerShell
+
 . .venv/Scripts/Activate.ps1
 
 ## Install package
+
 pip install -r requirements.txt
 
 ## Pick the interpreter
+
 In VS Code, press Ctrl+Shift+P → Python: Select Interpreter → choose your project’s .venv.
 
 ## Run project
+
 uvicorn app.main:app --reload
 
 ## run tests
+
 pytest -q
+
+## Follow
+
+https://github.com/zhanymkanov/fastapi-best-practices?tab=readme-ov-file#project-structure
+https://github.com/Netflix/dispatch
